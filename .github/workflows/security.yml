@@ -52,7 +52,7 @@ jobs:
           ignore-unfixed: true
           exit-code: "0" # jour 5 : mettre "1" pour bloquer la CI
 
-    semgrep:
+  semgrep:
     name: Semgrep
     runs-on: ubuntu-latest
     steps:
