@@ -29,7 +29,7 @@ Application de départ générée avec un assistant IA pour servir de support d'
 
 | Outil | Avant | Après |
 |---|---|---|
-| Gitleaks (secrets) | à compléter | à compléter |
+| Gitleaks (secrets) | 1 secret | à compléter |
 | Semgrep (code) | à compléter | à compléter |
-| Trivy (dépendances et image) | à compléter | à compléter |
+| Trivy (dépendances et image) | 11 dépendances, 1 Dockerfile, 87 image | à compléter |
 | OWASP ZAP (application lancée) | à compléter | à compléter |
