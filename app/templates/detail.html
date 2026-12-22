@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ application['company'] }}</h1>
+<p>{{ application['position'] }} <span class="tag">{{ application['status'] }}</span></p>
+<h2>Notes</h2>
+<div class="notes">{{ application['notes'] | safe }}</div>
+<form method="post" action="/applications/{{ application['id'] }}/delete"><button class="danger">Supprimer</button></form>
+<p><a href="/">Retour à la liste</a></p>
+{% endblock %}

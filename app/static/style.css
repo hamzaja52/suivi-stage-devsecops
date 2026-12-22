@@ -1,0 +1,17 @@
+:root { --ink: #1f2a44; --accent: #1e5a96; --line: #d5dce6; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: var(--ink); background: #f6f8fb; }
+header { padding: 1rem; background: var(--accent); }
+header a { color: #fff; font-weight: 600; text-decoration: none; }
+main { max-width: 40rem; margin: 0 auto; padding: 1rem; }
+form { display: grid; gap: .75rem; margin: 1rem 0; }
+form.inline { grid-template-columns: 1fr auto; }
+label { display: grid; gap: .25rem; }
+input, select, textarea, button { font: inherit; padding: .6rem; border: 1px solid var(--line); border-radius: .4rem; }
+button { background: var(--accent); color: #fff; border: 0; cursor: pointer; }
+button.secondary { background: #5b6b82; }
+button.danger { background: #b3261e; }
+.cards { list-style: none; padding: 0; }
+.cards li, .notes { background: #fff; border: 1px solid var(--line); border-radius: .4rem; padding: .75rem; margin-bottom: .5rem; }
+.tag { background: #e3ecf6; border-radius: 1rem; padding: .1rem .6rem; font-size: .85rem; }
+.error { color: #b3261e; }

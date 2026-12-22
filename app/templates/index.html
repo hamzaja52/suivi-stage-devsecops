@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Mes candidatures</h1>
+<form method="get" action="/" class="inline">
+  <input type="search" name="q" value="{{ q }}" placeholder="Entreprise ou poste" aria-label="Rechercher">
+  <button>Rechercher</button>
+</form>
+<ul class="cards">
+  {% for a in applications %}
+  <li><a href="/applications/{{ a['id'] }}">{{ a['company'] }}</a> {{ a['position'] }} <span class="tag">{{ a['status'] }}</span></li>
+  {% else %}
+  <li>Aucune candidature.</li>
+  {% endfor %}
+</ul>
+<h2>Ajouter une candidature</h2>
+<form method="post" action="/applications">
+  <label>Entreprise <input name="company" required></label>
+  <label>Poste <input name="position" required></label>
+  <label>Statut
+    <select name="status">{% for s in statuses %}<option>{{ s }}</option>{% endfor %}</select>
+  </label>
+  <label>Notes <textarea name="notes" rows="3"></textarea></label>
+  <button>Ajouter</button>
+</form>
+<form method="post" action="/logout"><button class="secondary">Se déconnecter</button></form>
+{% endblock %}
